@@ -25,7 +25,6 @@
 I'm leekos,a web security enthusiast.
 - 🔭 I’m currently studying on JXNU.
 - 🌱 I’m currently learning web&misc.
-- 📫 How to reach me: qq:MjUwMDQ5NTMyNQ==.
 
  <!-- for beauty 留个空行好看点 -->
   <div>&nbsp;</div>
