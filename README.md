@@ -46,10 +46,5 @@ Here are some ideas to get you started:
 -->
 
 
-![all-smile's GitHub stats](https://github-readme-stats.vercel.app/api?username=leekosss&show_icons=true&theme=tokyonight)
 
-<!-- for beauty 留个空行好看点 -->
-  <div>&nbsp;</div>
-  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leekosss&layout=compact&theme=tokyonight)
 
